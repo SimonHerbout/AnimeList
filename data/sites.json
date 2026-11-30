@@ -749,14 +749,6 @@
         ]
     },
     {
-        "name": "Animedex",
-        "url": "https://animedex.fun/",
-        "category": [
-            "streaming",
-            "anime"
-        ]
-    },
-    {
         "name": "Animeland",
         "url": "https://w7.animeland.tv/",
         "category": [
@@ -2288,6 +2280,16 @@
             "series",
             "app",
             "tools"
+        ]
+    },
+    {
+        "name": "CloudStream",
+        "url": "https://github.com/recloudstream/cloudstream",
+        "category": [
+            "streaming",
+            "movies",
+            "series",
+            "app"
         ]
     },
     {
