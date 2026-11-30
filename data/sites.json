@@ -390,8 +390,9 @@
     {
         "name": "Yflix",
         "url": [
-            "https://yflix.ws/",
-            "https://yflix.in/"
+            "https://yflix.watch/",
+            "https://yflix.in/",
+            "https://yflix.ws/"
         ],
         "category": [
             "streaming",
