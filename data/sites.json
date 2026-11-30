@@ -2293,6 +2293,42 @@
         ]
     },
     {
+        "name": "Lightflix",
+        "url": "https://lightflix.app/en",
+        "category": [
+            "streaming",
+            "movies",
+            "series"
+        ]
+    },
+    {
+        "name": "Movix",
+        "url": "https://movix.tokyo/",
+        "category": [
+            "streaming",
+            "movies",
+            "series"
+        ]
+    },
+    {
+        "name": "CineFlix",
+        "url": "https://cineflix.app/",
+        "category": [
+            "streaming",
+            "movies",
+            "series"
+        ]
+    },
+    {
+        "name": "Cineplex",
+        "url": "https://cineplex.media/",
+        "category": [
+            "streaming",
+            "movies",
+            "series"
+        ]
+    },
+    {
         "name": "MangaDex",
         "url": "https://mangadex.org/",
         "category": [
