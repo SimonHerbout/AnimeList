@@ -2225,6 +2225,72 @@
         ]
     },
     {
+        "name": "Movflix",
+        "url": "https://movflix.nl/",
+        "category": [
+            "streaming",
+            "movies",
+            "series"
+        ]
+    },
+    {
+        "name": "FlixHouse",
+        "url": "https://flixhouse.com/",
+        "category": [
+            "streaming",
+            "movies",
+            "series"
+        ]
+    },
+    {
+        "name": "Skonflix",
+        "url": "https://skonflix.com/",
+        "category": [
+            "streaming",
+            "movies",
+            "series"
+        ]
+    },
+    {
+        "name": "WatchIT",
+        "url": "https://watchitapp.com/",
+        "category": [
+            "streaming",
+            "movies",
+            "series",
+            "app"
+        ]
+    },
+    {
+        "name": "Torrentio",
+        "url": "https://torrentio.strem.fun/",
+        "category": [
+            "streaming",
+            "movies",
+            "series",
+            "tools"
+        ]
+    },
+    {
+        "name": "WatchMovieStream.me",
+        "url": "https://watchmoviestream.me/",
+        "category": [
+            "streaming",
+            "movies",
+            "series"
+        ]
+    },
+    {
+        "name": "DuckieTV",
+        "url": "https://duckie.tv/",
+        "category": [
+            "streaming",
+            "series",
+            "app",
+            "tools"
+        ]
+    },
+    {
         "name": "MangaDex",
         "url": "https://mangadex.org/",
         "category": [
