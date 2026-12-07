@@ -3552,5 +3552,131 @@
             "streaming",
             "movies"
         ]
+    },
+    {
+        "name": "1Waves",
+        "url": "https://www.1waves.gd/",
+        "category": [
+            "streaming",
+            "movies",
+            "series"
+        ]
+    },
+    {
+        "name": "1Flow",
+        "url": "https://www.1flow.st/",
+        "category": [
+            "streaming",
+            "movies",
+            "series"
+        ]
+    },
+    {
+        "name": "1Tube",
+        "url": "https://www.1tube.org/",
+        "category": [
+            "streaming",
+            "movies",
+            "series"
+        ]
+    },
+    {
+        "name": "MeowTV",
+        "url": "https://meowtv.ru/",
+        "category": [
+            "streaming",
+            "movies",
+            "series"
+        ]
+    },
+    {
+        "name": "Cinelite",
+        "url": "https://cinelite.st/",
+        "category": [
+            "streaming",
+            "movies",
+            "series"
+        ]
+    },
+    {
+        "name": "Rivo",
+        "url": "https://rivo.st/",
+        "category": [
+            "streaming",
+            "movies",
+            "series"
+        ]
+    },
+    {
+        "name": "CinemaBZ",
+        "url": "https://cinema.army/",
+        "category": [
+            "streaming",
+            "movies",
+            "series"
+        ]
+    },
+    {
+        "name": "Primeflix",
+        "url": "https://primeflix.to/",
+        "category": [
+            "streaming",
+            "movies",
+            "series"
+        ]
+    },
+    {
+        "name": "Cinejoy",
+        "url": "https://cinejoy.pk/",
+        "category": [
+            "streaming",
+            "movies",
+            "series"
+        ]
+    },
+    {
+        "name": "LeMovie",
+        "url": "https://lemovie.site/",
+        "category": [
+            "streaming",
+            "movies",
+            "series"
+        ]
+    },
+    {
+        "name": "Bingr",
+        "url": "https://bingr.st/home",
+        "category": [
+            "streaming",
+            "movies",
+            "series"
+        ]
+    },
+    {
+        "name": "StreamingUnity",
+        "url": "https://streamingunity.day/",
+        "category": [
+            "streaming",
+            "movies",
+            "series"
+        ]
+    },
+    {
+        "name": "NetPlayz",
+        "url": "https://netplayz.top/",
+        "category": [
+            "streaming",
+            "movies",
+            "series"
+        ]
+    },
+    {
+        "name": "Atlantic",
+        "url": "https://atlantic.bz/",
+        "category": [
+            "streaming",
+            "movies",
+            "series"
+        ]
     }
 ]
