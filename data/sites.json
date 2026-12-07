@@ -392,7 +392,8 @@
         "url": [
             "https://yflix.watch/",
             "https://yflix.in/",
-            "https://yflix.ws/"
+            "https://yflix.ws/",
+            "https://yflix.sh/"
         ],
         "category": [
             "streaming",
@@ -1593,7 +1594,10 @@
     },
     {
         "name": "Vidbox",
-        "url": "https://vidbox.wtf/",
+        "url": [
+            "https://vidbox.wtf/",
+            "https://vidbox.cx/"
+        ],
         "category": [
             "streaming",
             "movies",
