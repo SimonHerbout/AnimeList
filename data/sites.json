@@ -3678,5 +3678,41 @@
             "movies",
             "series"
         ]
+    },
+    {
+        "name": "Braflix",
+        "url": "https://braflix.uk/",
+        "category": [
+            "streaming",
+            "movies",
+            "series"
+        ]
+    },
+    {
+        "name": "Autoembed",
+        "url": "https://watch-v2.autoembed.app/",
+        "category": [
+            "streaming",
+            "movies",
+            "series"
+        ]
+    },
+    {
+        "name": "CineHD",
+        "url": "https://cinehd.dev/",
+        "category": [
+            "streaming",
+            "movies",
+            "series"
+        ]
+    },
+    {
+        "name": "MoviesDL",
+        "url": "https://moviesdl.cc/",
+        "category": [
+            "streaming",
+            "movies",
+            "series"
+        ]
     }
 ]
